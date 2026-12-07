@@ -22,7 +22,7 @@ Bign.
 
 For each security level, the recommended curve was generated as follows:
 
-* 50 curves satisfying the requirements 1 -- 13 were constructed from the
+* 50 curves satisfying the requirements 1 -- 14 were constructed from the
   smallest possible `Bin2Int(seed)` values, starting at `0`;
 * among these curves, the one that yields the maximum of `min(gpf(q-1),
   gpf(q+1))` was chosen.
