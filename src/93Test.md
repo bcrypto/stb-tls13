@@ -1,6 +1,6 @@
-# Test vectors {#TEST}
+# Test Vectors {#TEST}
 
-## Test Vectors for Belt algorithms
+## Test Vectors for Belt Algorithms
 
 ### Test Vectors for `belt-block`
 
